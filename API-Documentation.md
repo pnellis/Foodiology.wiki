@@ -13,13 +13,20 @@ Account is used to store and retrieve user information and user interactions wit
 7. **handle_request**: Allows the user to accept or reject a friendship request. If accepted, both users are added as friends of one another.
 
 ## Find
+1. **find**: 
 
 ## Post
 
 Post allows users to create their own recipes, as well as comment on and like other recipes. The following API functions can be found in the Post app:
 
-1. 
-2. 
+1. **post_list**:
+2. **post_detail**:
+3. **post_list_profile**:
+4. **post_create**:
+5. **post_like**:
+6. **post_create_comment**:
+7. **post_delete**:
+8: **post_report**:
 
 ## Search
 
@@ -30,3 +37,6 @@ Search allows users to search recipes by ingredients, as well as time, yield, me
 ## Pantry
 
 Pantry allows users to store a list of their current ingredients.
+
+1. **pantry_list**:
+2. **pantry_detail**:
