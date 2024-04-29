@@ -13,20 +13,20 @@ Account is used to store and retrieve user information and user interactions wit
 7. **handle_request**: Allows the user to accept or reject a friendship request. If accepted, both users are added as friends of one another.
 
 ## Find
-1. **find**: 
+1. **find**: Allows a user to search for and find other user accounts.
 
 ## Post
 
 Post allows users to create their own recipes, as well as comment on and like other recipes. The following API functions can be found in the Post app:
 
-1. **post_list**:
-2. **post_detail**:
-3. **post_list_profile**:
-4. **post_create**:
-5. **post_like**:
-6. **post_create_comment**:
-7. **post_delete**:
-8: **post_report**:
+1. **post_list**: Retrieves posts made by a user's friends.
+2. **post_detail**: Retrieves the contents of a specified post.
+3. **post_list_profile**: Retrieves a different user's profile information, including their public profile information, the option to send a friendship request (if the two users are not already friends), and their posted recipes.
+4. **post_create**: 
+5. **post_like**: Allows a user to like a recipe.
+6. **post_create_comment**: Allows a user to post a comment on a recipe.
+7. **post_delete**: Delete's a user's post.
+8: **post_report**: Allows a user to report another user's post (posts that may contain offensive content).
 
 ## Search
 
@@ -36,7 +36,7 @@ Search allows users to search recipes by ingredients, as well as time, yield, me
 
 ## Pantry
 
-Pantry allows users to store a list of their current ingredients.
+Pantry allows users to store a list of the ingredients that they currently have available.
 
-1. **pantry_list**:
-2. **pantry_detail**:
+1. **pantry_list**: Allows a user to initially input an ingredient into their pantry, then subsequently displays the ingredient.
+2. **pantry_detail**: Allows a user to edit their pantry ingredients.
