@@ -25,7 +25,8 @@ Post allows users to create their own recipes, as well as comment on and like ot
 4. **post_create**:
 5. **post_like**:
 6. **post_create_comment**:
-7. **post_delete**:
+7. **post_delete**: 
+
 8: **post_report**:
 
 ## Search
